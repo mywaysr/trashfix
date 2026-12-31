@@ -58,3 +58,7 @@ swift test
 # exFAT 시험까지 실행하려면 exFAT 디스크 안의 빈 폴더를 지정합니다
 TRASHFIX_EXFAT=/Volumes/디스크/시험폴더 swift test
 ```
+
+## 라이선스
+
+[MIT](LICENSE). 누구나 쓰고, 고치고, 배포할 수 있습니다. 보증은 없습니다.
