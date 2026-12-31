@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+build/
+build-release/
+dist/
+xcuserdata/
+Config/Local.xcconfig
+# 개인 작업 기록
+plan/
+tools/
+진단대상/

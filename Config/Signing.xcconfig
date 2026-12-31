@@ -1,0 +1,7 @@
+// 기본은 인증서 없이 내 맥에서만 실행하는 서명이다.
+// 내 인증서를 쓰려면 Local.xcconfig(저장소에 올리지 않음)에 아래 두 줄을 적는다.
+//   DEVELOPMENT_TEAM = 내 팀 ID
+//   CODE_SIGN_IDENTITY = Apple Development
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = -
+#include? "Local.xcconfig"
